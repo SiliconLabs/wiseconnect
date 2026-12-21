@@ -1,0 +1,294 @@
+/*******************************************************************************
+ * @file  sl_si91x_psa_sha3.c
+ * @brief PSA SHA3 driver implementation for Si91x
+ *******************************************************************************
+ * # License
+ * <b>Copyright 2026 Silicon Laboratories Inc. www.silabs.com</b>
+ *******************************************************************************
+ *
+ * SPDX-License-Identifier: Zlib
+ *
+ * The licensor of this software is Silicon Laboratories Inc.
+ *
+ * This software is provided 'as-is', without any express or implied
+ * warranty. In no event will the authors be held liable for any damages
+ * arising from the use of this software.
+ *
+ * Permission is granted to anyone to use this software for any purpose,
+ * including commercial applications, and to alter it and redistribute it
+ * freely, subject to the following restrictions:
+ *
+ * 1. The origin of this software must not be misrepresented; you must not
+ *    claim that you wrote the original software. If you use this software
+ *    in a product, an acknowledgment in the product documentation would be
+ *    appreciated but is not required.
+ * 2. Altered source versions must be plainly marked as such, and must not be
+ *    misrepresented as being the original software.
+ * 3. This notice may not be removed or altered from any source distribution.
+ *
+ ******************************************************************************/
+#include "sl_si91x_sha3.h"
+#include "sli_si91x_crypto_driver_functions.h"
+#include "sl_si91x_psa_sha3.h"
+
+#if defined(PSA_WANT_ALG_SHA3_224) || defined(PSA_WANT_ALG_SHA3_256) || defined(PSA_WANT_ALG_SHA3_384) \
+  || defined(PSA_WANT_ALG_SHA3_512)
+static psa_status_t sli_si91x_get_sha3_params_from_alg(psa_algorithm_t alg, uint8_t *sha_algo, size_t *digest_size)
+{
+  switch (alg) {
+#if defined(PSA_WANT_ALG_SHA3_224)
+    case PSA_ALG_SHA3_224:
+      *sha_algo    = SL_SI91X_SHA3_224;
+      *digest_size = SL_SI91X_SHA3_224_DIGEST_LEN;
+      break;
+#endif
+#if defined(PSA_WANT_ALG_SHA3_256)
+    case PSA_ALG_SHA3_256:
+      *sha_algo    = SL_SI91X_SHA3_256;
+      *digest_size = SL_SI91X_SHA3_256_DIGEST_LEN;
+      break;
+#endif
+#if defined(PSA_WANT_ALG_SHA3_384)
+    case PSA_ALG_SHA3_384:
+      *sha_algo    = SL_SI91X_SHA3_384;
+      *digest_size = SL_SI91X_SHA3_384_DIGEST_LEN;
+      break;
+#endif
+#if defined(PSA_WANT_ALG_SHA3_512)
+    case PSA_ALG_SHA3_512:
+      *sha_algo    = SL_SI91X_SHA3_512;
+      *digest_size = SL_SI91X_SHA3_512_DIGEST_LEN;
+      break;
+#endif
+    default:
+      return PSA_ERROR_NOT_SUPPORTED;
+  }
+  return PSA_SUCCESS;
+}
+
+static psa_status_t sli_si91x_get_sha3_algo_from_digest_size(size_t digest_size, uint8_t *sha_algo)
+{
+  switch (digest_size) {
+#if defined(PSA_WANT_ALG_SHA3_224)
+    case SL_SI91X_SHA3_224_DIGEST_LEN:
+      *sha_algo = SL_SI91X_SHA3_224;
+      break;
+#endif
+#if defined(PSA_WANT_ALG_SHA3_256)
+    case SL_SI91X_SHA3_256_DIGEST_LEN:
+      *sha_algo = SL_SI91X_SHA3_256;
+      break;
+#endif
+#if defined(PSA_WANT_ALG_SHA3_384)
+    case SL_SI91X_SHA3_384_DIGEST_LEN:
+      *sha_algo = SL_SI91X_SHA3_384;
+      break;
+#endif
+#if defined(PSA_WANT_ALG_SHA3_512)
+    case SL_SI91X_SHA3_512_DIGEST_LEN:
+      *sha_algo = SL_SI91X_SHA3_512;
+      break;
+#endif
+    default:
+      return PSA_ERROR_BAD_STATE;
+  }
+  return PSA_SUCCESS;
+}
+#endif
+
+psa_status_t sli_si91x_crypto_sha3_hash_compute(psa_algorithm_t alg,
+                                                const uint8_t *input,
+                                                size_t input_length,
+                                                uint8_t *hash,
+                                                size_t hash_size,
+                                                size_t *hash_length)
+{
+  psa_status_t status = PSA_ERROR_GENERIC_ERROR;
+
+  uint8_t sha_algo;
+
+#if defined(PSA_WANT_ALG_SHA3_224) || defined(PSA_WANT_ALG_SHA3_256) || defined(PSA_WANT_ALG_SHA3_384) \
+  || defined(PSA_WANT_ALG_SHA3_512)
+
+  if (((input == NULL) && (input_length > 0)) || ((hash == NULL) && (hash_size > 0))
+      || ((hash_length == NULL) && (hash_size > 0)) || (input_length > UINT16_MAX)) {
+    return PSA_ERROR_INVALID_ARGUMENT;
+  }
+
+  status = sli_si91x_get_sha3_params_from_alg(alg, &sha_algo, hash_length);
+  if (status != PSA_SUCCESS) {
+    *hash_length = SL_SI91X_SHA3_LEN_INVALID;
+    return status;
+  }
+
+#ifdef SL_SI91X_SIDE_BAND_CRYPTO
+  status = convert_si91x_error_code_to_psa_status(
+    sl_si91x_mp_sha3(sha_algo, (uint8_t *)input, (uint16_t)input_length, (FIRST_CHUNK | LAST_CHUNK), hash));
+  if (status != PSA_SUCCESS) {
+    *hash_length = SL_SI91X_SHA3_LEN_INVALID;
+  }
+#else
+  status =
+    convert_si91x_error_code_to_psa_status(sl_si91x_sha3(sha_algo, (uint8_t *)input, (uint16_t)input_length, hash));
+  if (status != PSA_SUCCESS) {
+    *hash_length = SL_SI91X_SHA3_LEN_INVALID;
+  }
+#endif
+
+#else
+  (void)alg;
+  (void)input;
+  (void)input_length;
+  (void)hash;
+  (void)hash_size;
+  (void)hash_length;
+  (void)sha_algo;
+#endif
+
+  return status;
+}
+
+psa_status_t sli_si91x_crypto_sha3_hash_setup(sli_si91x_crypto_sha3_operation_t *operation, psa_algorithm_t alg)
+{
+#if defined(PSA_WANT_ALG_SHA3_224) || defined(PSA_WANT_ALG_SHA3_256) || defined(PSA_WANT_ALG_SHA3_384) \
+  || defined(PSA_WANT_ALG_SHA3_512)
+
+  psa_status_t status = PSA_ERROR_GENERIC_ERROR;
+  uint8_t sha_algo    = 0;
+
+  if (operation == NULL) {
+    return PSA_ERROR_INVALID_ARGUMENT;
+  }
+
+  if (!PSA_ALG_IS_HASH(alg)) {
+    return PSA_ERROR_INVALID_ARGUMENT;
+  }
+
+  memset(operation, 0, sizeof(sli_si91x_crypto_sha3_operation_t));
+
+  status = sli_si91x_get_sha3_params_from_alg(alg, &sha_algo, &operation->digest_size);
+  if (status != PSA_SUCCESS) {
+    operation->digest_size = SL_SI91X_SHA3_LEN_INVALID;
+    return status;
+  }
+
+  status = convert_si91x_error_code_to_psa_status(sl_si91x_mp_sha3(sha_algo, NULL, 0, FIRST_CHUNK, NULL));
+  if (status != PSA_SUCCESS) {
+    operation->digest_size = SL_SI91X_SHA3_LEN_INVALID;
+  }
+  return status;
+
+#else
+
+  (void)operation;
+  (void)alg;
+
+  return PSA_ERROR_NOT_SUPPORTED;
+
+#endif
+}
+
+psa_status_t sli_si91x_crypto_sha3_hash_update(sli_si91x_crypto_sha3_operation_t *operation,
+                                               const uint8_t *input,
+                                               size_t input_length)
+{
+#if defined(PSA_WANT_ALG_SHA3_224) || defined(PSA_WANT_ALG_SHA3_256) || defined(PSA_WANT_ALG_SHA3_384) \
+  || defined(PSA_WANT_ALG_SHA3_512)
+
+  psa_status_t status = PSA_ERROR_GENERIC_ERROR;
+  uint8_t sha_algo    = 0;
+
+  if ((operation == NULL) || ((input == NULL) && (input_length > 0)) || (input_length > UINT16_MAX)) {
+    return PSA_ERROR_INVALID_ARGUMENT;
+  }
+
+  if (input_length == 0) {
+    return PSA_SUCCESS;
+  }
+
+  status = sli_si91x_get_sha3_algo_from_digest_size(operation->digest_size, &sha_algo);
+  if (status != PSA_SUCCESS) {
+    return status;
+  }
+
+  status = convert_si91x_error_code_to_psa_status(
+    sl_si91x_mp_sha3(sha_algo, input, (uint16_t)input_length, MIDDLE_CHUNK, NULL));
+  if (status != PSA_SUCCESS) {
+    operation->digest_size = SL_SI91X_SHA3_LEN_INVALID;
+  }
+  return status;
+
+#else
+
+  (void)operation;
+  (void)input;
+  (void)input_length;
+
+  return PSA_ERROR_NOT_SUPPORTED;
+
+#endif
+}
+
+psa_status_t sli_si91x_crypto_sha3_hash_finish(sli_si91x_crypto_sha3_operation_t *operation,
+                                               uint8_t *hash,
+                                               size_t hash_size,
+                                               size_t *hash_length)
+{
+#if defined(PSA_WANT_ALG_SHA3_224) || defined(PSA_WANT_ALG_SHA3_256) || defined(PSA_WANT_ALG_SHA3_384) \
+  || defined(PSA_WANT_ALG_SHA3_512)
+
+  psa_status_t status = PSA_ERROR_GENERIC_ERROR;
+  uint8_t sha_algo    = 0;
+
+  if ((operation == NULL) || ((hash == NULL) && (hash_size > 0)) || (hash_length == NULL)) {
+    return PSA_ERROR_INVALID_ARGUMENT;
+  }
+
+  if (hash_size < operation->digest_size) {
+    return PSA_ERROR_BUFFER_TOO_SMALL;
+  }
+
+  status = sli_si91x_get_sha3_algo_from_digest_size(operation->digest_size, &sha_algo);
+  if (status != PSA_SUCCESS) {
+    return status;
+  }
+
+  status = convert_si91x_error_code_to_psa_status(sl_si91x_mp_sha3(sha_algo, NULL, 0, LAST_CHUNK, hash));
+  if (status != PSA_SUCCESS) {
+    operation->digest_size = SL_SI91X_SHA3_LEN_INVALID;
+  }
+  *hash_length = operation->digest_size;
+  return status;
+
+#else
+
+  (void)operation;
+  (void)hash;
+  (void)hash_size;
+  (void)hash_length;
+
+  return PSA_ERROR_NOT_SUPPORTED;
+
+#endif
+}
+
+psa_status_t sli_si91x_crypto_sha3_hash_abort(sli_si91x_crypto_sha3_operation_t *operation)
+{
+#if defined(PSA_WANT_ALG_SHA3_224) || defined(PSA_WANT_ALG_SHA3_256) || defined(PSA_WANT_ALG_SHA3_384) \
+  || defined(PSA_WANT_ALG_SHA3_512)
+
+  if (operation == NULL) {
+    return PSA_ERROR_INVALID_ARGUMENT;
+  }
+
+  memset(operation, 0, sizeof(sli_si91x_crypto_sha3_operation_t));
+  return PSA_SUCCESS;
+
+#else
+
+  (void)operation;
+
+  return PSA_ERROR_NOT_SUPPORTED;
+
+#endif
+}

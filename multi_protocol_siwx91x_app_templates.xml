@@ -1,0 +1,482 @@
+<?xml version='1.0' encoding='ASCII'?>
+<model:MDescriptors xmlns:model="http://www.silabs.com/ss/Studio.ecore">
+  <descriptors name="wifi_ble_host_station_ble_provisioning_freertos_spi" label="Wi-Fi Bluetooth LE - Host Station BLE Provisioning FreeRTOS (SPI)" description="Demonstrates how to provision Wi-Fi AP credentials over Bluetooth LE and connect to an access point using Wi-Fi and Bluetooth LE with an external host connected over SPI.">
+    <properties key="namespace" value="template.uc" />
+    <properties key="keywords" value="universal\ configurator" />
+    <properties key="projectFilePaths" value="examples/snippets/wlan_ble/wifi_ble_station_ble_provisioning_freertos/wifi_ble_host_station_ble_provisioning_freertos_spi.slcp" />
+    <properties key="boardCompatibility" value="com.silabs.board.none brd4180a brd4180b brd4186c brd4120a" />
+    <properties key="partCompatibility" value=" mcu.arm.efr32.mg21.* mcu.arm.efr32.mg21.* mcu.arm.efr32.mg24.* mcu.arm.efr32.mg26.* mcu.arm.efr32.fg25.*" />
+    <properties key="ideCompatibility" value="makefile-ide simplicity-ide visual-studio-code generic-template" />
+    <properties key="toolchainCompatibility" value="gcc llvm" />
+    <properties key="quality" value="production" />
+    <properties key="category" value="Example|Wi-Fi_BLE" />
+    <properties key="stockConfigCompatibility" value="com.silabs.ss.framework.project.toolchain.core.default" />
+    <properties key="sdkAndProtocolTags" value="" />
+    <properties key="readmeFiles" value="examples/snippets/wlan_ble/wifi_ble_station_ble_provisioning_freertos/readme.md" />
+    <properties key="filters" value="Device\ Type|Host Wireless\ Technology|Wi-Fi Wireless\ Technology|Bluetooth Project\ Difficulty|Intermediate" />
+  </descriptors>
+  <descriptors name="wifi_ble_soc_station_ble_provisioning_freertos" label="Wi-Fi Bluetooth LE - SoC Station BLE Provisioning FreeRTOS" description="Demonstrates how to provision Wi-Fi AP credentials over Bluetooth LE and connect to an access point using Wi-Fi and Bluetooth LE.">
+    <properties key="namespace" value="template.uc" />
+    <properties key="keywords" value="universal\ configurator" />
+    <properties key="projectFilePaths" value="examples/snippets/wlan_ble/wifi_ble_station_ble_provisioning_freertos/wifi_ble_soc_station_ble_provisioning_freertos.slcp" />
+    <properties key="boardCompatibility" value="com.silabs.board.none brd2605a brd2605b brd2911a brd2708a brd4338a brd4342a brd4340a brd4343a brd4343b brd4343c brd4339b brd4339c brd4339d brd4339e brd4340b brd4343q brd9084a brd9084b brd9084c brd9084d brd4343s" />
+    <properties key="partCompatibility" value=" .*si917.* .*siwg917y121mgnxa.* .*siwg917m111mgtba.* .*siwg917m141xgtba.* .*siwg917y111mgab.* .*siwg917y111mgnba.* .*siwg917m121xgtba.* .*siwg917m111xgtba.* .*siwg917m100mgtba.* .*siwg917m110lgtba.* .*siwg917y110lgnba.* .*siwg917y110lgaba.* .*siwg917y111mgaxa.* .*siwg917y121mgaxa.*" />
+    <properties key="ideCompatibility" value="makefile-ide simplicity-ide visual-studio-code generic-template" />
+    <properties key="toolchainCompatibility" value="gcc llvm" />
+    <properties key="quality" value="production" />
+    <properties key="category" value="Example|Wi-Fi_BLE" />
+    <properties key="stockConfigCompatibility" value="com.silabs.ss.framework.project.toolchain.core.default" />
+    <properties key="sdkAndProtocolTags" value="" />
+    <properties key="readmeFiles" value="examples/snippets/wlan_ble/wifi_ble_station_ble_provisioning_freertos/readme.md" />
+    <properties key="filters" value="Device\ Type|SoC Wireless\ Technology|Wi-Fi Wireless\ Technology|Bluetooth Project\ Difficulty|Intermediate" />
+  </descriptors>
+  <descriptors name="wifi_ble_host_unified_ae_coex_app_freertos_spi" label="Wi-Fi Bluetooth LE - Host Unified AE Coex App FreeRTOS (SPI)" description="Demonstrates how to run Bluetooth LE extended advertising, scanning and central and peripheral features with Wi-Fi TCP throughput in coexistence mode using Wi-Fi and Bluetooth LE with an external host connected over SPI.">
+    <properties key="namespace" value="template.uc" />
+    <properties key="keywords" value="universal\ configurator" />
+    <properties key="projectFilePaths" value="examples/snippets/wlan_ble/wifi_ble_unified_ae_coex_app_freertos/wifi_ble_host_unified_ae_coex_app_freertos_spi.slcp" />
+    <properties key="boardCompatibility" value="com.silabs.board.none brd4180a brd4180b brd4186c brd4120a" />
+    <properties key="partCompatibility" value=" mcu.arm.efr32.mg21.* mcu.arm.efr32.mg21.* mcu.arm.efr32.mg24.* mcu.arm.efr32.mg26.* mcu.arm.efr32.fg25.*" />
+    <properties key="ideCompatibility" value="makefile-ide simplicity-ide visual-studio-code generic-template" />
+    <properties key="toolchainCompatibility" value="gcc llvm" />
+    <properties key="quality" value="production" />
+    <properties key="category" value="Example|BLE" />
+    <properties key="stockConfigCompatibility" value="com.silabs.ss.framework.project.toolchain.core.default" />
+    <properties key="sdkAndProtocolTags" value="" />
+    <properties key="readmeFiles" value="examples/snippets/wlan_ble/wifi_ble_unified_ae_coex_app_freertos/readme.md" />
+    <properties key="filters" value="Device\ Type|Host Wireless\ Technology|Wi-Fi Wireless\ Technology|Bluetooth Project\ Difficulty|Advanced" />
+  </descriptors>
+  <descriptors name="wifi_ble_soc_unified_ae_coex_app_freertos" label="Wi-Fi Bluetooth LE - SoC Unified AE Coex App FreeRTOS" description="Demonstrates how to run Bluetooth LE extended advertising, scanning and central and peripheral features with Wi-Fi TCP throughput in coexistence mode using Wi-Fi and Bluetooth LE.">
+    <properties key="namespace" value="template.uc" />
+    <properties key="keywords" value="universal\ configurator" />
+    <properties key="projectFilePaths" value="examples/snippets/wlan_ble/wifi_ble_unified_ae_coex_app_freertos/wifi_ble_soc_unified_ae_coex_app_freertos.slcp" />
+    <properties key="boardCompatibility" value="com.silabs.board.none brd2605a brd2605b brd4338a brd4342a brd4340a brd4339b brd4339c brd4339d brd4339e brd4343a brd4343b brd4343c brd4343q brd9084a brd9084b brd9084c brd9084d brd4343s brd2708a brd2911a" />
+    <properties key="partCompatibility" value=" .*si917.* .*siwg917m111mgtba.* .*siwg917m141xgtba.* .*siwg917y111mgab.* .*siwg917y111mgnba.* .*siwg917y121mgnb.* .*siwg917m121xgtba.* .*siwg917m111xgtba.* .*siwg917m100mgtba.* .*siwg917m100xntba.* .*siwg917m110lgtba.* .*siwg917y110lgnba.* .*siwg917y111mgaxa.* .*siwg917y121mgnxa.* .*siwg917y111mgnxa.* .*siwg917y121mgaxa.*" />
+    <properties key="ideCompatibility" value="makefile-ide simplicity-ide visual-studio-code generic-template" />
+    <properties key="toolchainCompatibility" value="gcc llvm" />
+    <properties key="quality" value="production" />
+    <properties key="category" value="Example|BLE" />
+    <properties key="stockConfigCompatibility" value="com.silabs.ss.framework.project.toolchain.core.default" />
+    <properties key="sdkAndProtocolTags" value="" />
+    <properties key="readmeFiles" value="examples/snippets/wlan_ble/wifi_ble_unified_ae_coex_app_freertos/readme.md" />
+    <properties key="filters" value="Device\ Type|SoC Wireless\ Technology|Wi-Fi Wireless\ Technology|Bluetooth Project\ Difficulty|Advanced" />
+  </descriptors>
+  <descriptors name="wifi_ble_soc_unified_ae_coex_app_freertos_psram" label="Wi-Fi Bluetooth LE - SoC Unified AE Coex App FreeRTOS (PSRAM)" description="Demonstrates how to run Bluetooth LE extended advertising, scanning and central and peripheral features with Wi-Fi TCP throughput in coexistence mode using Wi-Fi and Bluetooth LE with PSRAM.">
+    <properties key="namespace" value="template.uc" />
+    <properties key="keywords" value="universal\ configurator" />
+    <properties key="projectFilePaths" value="examples/snippets/wlan_ble/wifi_ble_unified_ae_coex_app_freertos/wifi_ble_soc_unified_ae_coex_app_freertos_psram.slcp" />
+    <properties key="boardCompatibility" value="com.silabs.board.none brd4340a brd4342a brd4339a brd4343q brd4343s brd2708a" />
+    <properties key="partCompatibility" value=" .*si917.* .*siwg917m111mgtba.* .*siwg917y121mgnb.* .*siwg917y121mgnxa.* .*siwg917m141xgtba.* .*siwg917y111mgab.* .*siwg917y111mgnba.* .*siwg917m121xgtba.* .*siwg917m111xgtba.* .*siwg917m110lgtba.* .*siwg917y121mgaba.* .*siwg917y121mgaxa.*" />
+    <properties key="ideCompatibility" value="makefile-ide simplicity-ide visual-studio-code generic-template" />
+    <properties key="toolchainCompatibility" value="gcc llvm" />
+    <properties key="quality" value="production" />
+    <properties key="category" value="Example|BLE" />
+    <properties key="stockConfigCompatibility" value="com.silabs.ss.framework.project.toolchain.core.default" />
+    <properties key="sdkAndProtocolTags" value="" />
+    <properties key="readmeFiles" value="examples/snippets/wlan_ble/wifi_ble_unified_ae_coex_app_freertos/readme.md" />
+    <properties key="filters" value="Device\ Type|SoC Wireless\ Technology|Wi-Fi Wireless\ Technology|Bluetooth Project\ Difficulty|Advanced" />
+  </descriptors>
+  <descriptors name="wifi_ble_soc_https_ble_dual_role_freertos" label="Wi-Fi Bluetooth LE - SoC HTTPS BLE Dual Role FreeRTOS" description="Demonstrates how to transfer data simultaneously over Wi-Fi HTTPS and Bluetooth LE dual role using Wi-Fi and Bluetooth LE.">
+    <properties key="namespace" value="template.uc" />
+    <properties key="keywords" value="universal\ configurator" />
+    <properties key="projectFilePaths" value="examples/snippets/wlan_ble/wifi_ble_https_ble_dual_role_freertos/wifi_ble_soc_https_ble_dual_role_freertos.slcp" />
+    <properties key="boardCompatibility" value="com.silabs.board.none brd2605a brd2605b brd2911a brd2708a brd4338a brd4342a brd4340a brd4343a brd4343b brd4343c brd4339b brd4339c brd4339d brd4339e brd4340b brd4343q brd9084a brd9084b brd9084c brd9084d brd4343s" />
+    <properties key="partCompatibility" value=" .*si917.* .*siwg917y121mgnxa.* .*siwg917m111mgtba.* .*siwg917m141xgtba.* .*siwg917y111mgab.* .*siwg917y111mgnba.* .*siwg917m121xgtba.* .*siwg917m111xgtba.* .*siwg917m100mgtba.* .*siwg917m110lgtba.* .*siwg917y110lgnba.* .*siwg917y111mgaxa.* .*siwg917y121mgaxa.*" />
+    <properties key="ideCompatibility" value="makefile-ide simplicity-ide visual-studio-code generic-template" />
+    <properties key="toolchainCompatibility" value="gcc llvm" />
+    <properties key="quality" value="production" />
+    <properties key="category" value="Example|Wi-Fi_BLE" />
+    <properties key="stockConfigCompatibility" value="com.silabs.ss.framework.project.toolchain.core.default" />
+    <properties key="sdkAndProtocolTags" value="" />
+    <properties key="readmeFiles" value="examples/snippets/wlan_ble/wifi_ble_https_ble_dual_role_freertos/readme.md" />
+    <properties key="filters" value="Device\ Type|SoC Wireless\ Technology|Bluetooth Project\ Difficulty|Advanced" />
+  </descriptors>
+  <descriptors name="wifi_ble_host_https_ble_dual_role_freertos_spi" label="Wi-Fi Bluetooth LE - Host HTTPS BLE Dual Role FreeRTOS (SPI)" description="Demonstrates how to transfer data simultaneously over Wi-Fi HTTPS and Bluetooth LE dual role using Wi-Fi and Bluetooth LE with an external host connected over SPI.">
+    <properties key="namespace" value="template.uc" />
+    <properties key="keywords" value="universal\ configurator" />
+    <properties key="projectFilePaths" value="examples/snippets/wlan_ble/wifi_ble_https_ble_dual_role_freertos/wifi_ble_host_https_ble_dual_role_freertos_spi.slcp" />
+    <properties key="boardCompatibility" value="com.silabs.board.none brd4180a brd4180b brd4186c brd4120a" />
+    <properties key="partCompatibility" value=" mcu.arm.efr32.mg21.* mcu.arm.efr32.mg21.* mcu.arm.efr32.mg24.* mcu.arm.efr32.mg26.* mcu.arm.efr32.fg25.*" />
+    <properties key="ideCompatibility" value="makefile-ide simplicity-ide visual-studio-code generic-template" />
+    <properties key="toolchainCompatibility" value="gcc llvm" />
+    <properties key="quality" value="production" />
+    <properties key="category" value="Example|Wi-Fi_BLE" />
+    <properties key="stockConfigCompatibility" value="com.silabs.ss.framework.project.toolchain.core.default" />
+    <properties key="sdkAndProtocolTags" value="" />
+    <properties key="readmeFiles" value="examples/snippets/wlan_ble/wifi_ble_https_ble_dual_role_freertos/readme.md" />
+    <properties key="filters" value="Device\ Type|Host Wireless\ Technology|Wi-Fi Wireless\ Technology|Bluetooth Project\ Difficulty|Advanced" />
+  </descriptors>
+  <descriptors name="wifi_ble_soc_https_ble_dual_role_freertos_psram" label="Wi-Fi Bluetooth LE - SoC HTTPS BLE Dual Role FreeRTOS (PSRAM)" description="Demonstrates how to transfer data simultaneously over Wi-Fi HTTPS and Bluetooth LE dual role using Wi-Fi and Bluetooth LE with PSRAM.">
+    <properties key="namespace" value="template.uc" />
+    <properties key="keywords" value="universal\ configurator" />
+    <properties key="projectFilePaths" value="examples/snippets/wlan_ble/wifi_ble_https_ble_dual_role_freertos/wifi_ble_soc_https_ble_dual_role_freertos_psram.slcp" />
+    <properties key="boardCompatibility" value="com.silabs.board.none brd4340a brd4342a brd4339a brd4343q brd4343s brd2708a" />
+    <properties key="partCompatibility" value=" .*si917.* .*siwg917m111mgtba.* .*siwg917y121mgnb.* .*siwg917y121mgnxa.* .*siwg917m141xgtba.* .*siwg917y111mgab.* .*siwg917y111mgnba.* .*siwg917m121xgtba.* .*siwg917m111xgtba.* .*siwg917m110lgtba.* .*siwg917y121mgaba.* .*siwg917y121mgaxa.*" />
+    <properties key="ideCompatibility" value="makefile-ide simplicity-ide visual-studio-code generic-template" />
+    <properties key="toolchainCompatibility" value="gcc llvm" />
+    <properties key="quality" value="production" />
+    <properties key="category" value="Example|Wi-Fi_BLE" />
+    <properties key="stockConfigCompatibility" value="com.silabs.ss.framework.project.toolchain.core.default" />
+    <properties key="sdkAndProtocolTags" value="" />
+    <properties key="readmeFiles" value="examples/snippets/wlan_ble/wifi_ble_https_ble_dual_role_freertos/readme.md" />
+    <properties key="filters" value="Device\ Type|SoC Wireless\ Technology|Bluetooth Project\ Difficulty|Advanced" />
+  </descriptors>
+  <descriptors name="wifi_ble_soc_station_ble_throughput_app_freertos" label="Wi-Fi Bluetooth LE - SoC Station BLE Throughput App FreeRTOS" description="Demonstrates how to measure Wi-Fi throughput while Bluetooth LE remains connected using Wi-Fi and Bluetooth LE.">
+    <properties key="namespace" value="template.uc" />
+    <properties key="keywords" value="universal\ configurator" />
+    <properties key="projectFilePaths" value="examples/snippets/wlan_ble/wifi_ble_station_ble_throughput_app_freertos/wifi_ble_soc_station_ble_throughput_app_freertos.slcp" />
+    <properties key="boardCompatibility" value="com.silabs.board.none brd4338a brd2911a brd2708a brd4342a brd4340a brd4343a brd4343b brd4343c brd4339b brd4339c brd4339d brd4339e brd4340b brd4343q brd9084a brd9084b brd9084c brd9084d brd4343s" />
+    <properties key="partCompatibility" value=" .*si917.* .*siwg917y121mgnxa.* .*siwg917m111mgtba.* .*siwg917m141xgtba.* .*siwg917y111mgab.* .*siwg917y111mgnba.* .*siwg917m121xgtba.* .*siwg917m111xgtba.* .*siwg917m100mgtba.* .*siwg917m110lgtba.* .*siwg917y110lgnba.* .*siwg917y110lgaba.* .*siwg917y111mgaxa.* .*siwg917y121mgaxa.*" />
+    <properties key="ideCompatibility" value="makefile-ide simplicity-ide visual-studio-code generic-template" />
+    <properties key="toolchainCompatibility" value="gcc llvm" />
+    <properties key="quality" value="production" />
+    <properties key="category" value="Example|Wi-Fi_BLE" />
+    <properties key="stockConfigCompatibility" value="com.silabs.ss.framework.project.toolchain.core.default" />
+    <properties key="sdkAndProtocolTags" value="" />
+    <properties key="readmeFiles" value="examples/snippets/wlan_ble/wifi_ble_station_ble_throughput_app_freertos/readme.md" />
+    <properties key="filters" value="Device\ Type|SoC Wireless\ Technology|Wi-Fi Wireless\ Technology|Bluetooth Project\ Difficulty|Advanced" />
+  </descriptors>
+  <descriptors name="wifi_ble_soc_station_ble_throughput_app_freertos_psram" label="Wi-Fi Bluetooth LE - SoC Station BLE Throughput App FreeRTOS (PSRAM)" description="Demonstrates how to measure Wi-Fi throughput while Bluetooth LE remains connected using Wi-Fi and Bluetooth LE with PSRAM.">
+    <properties key="namespace" value="template.uc" />
+    <properties key="keywords" value="universal\ configurator" />
+    <properties key="projectFilePaths" value="examples/snippets/wlan_ble/wifi_ble_station_ble_throughput_app_freertos/wifi_ble_soc_station_ble_throughput_app_freertos_psram.slcp" />
+    <properties key="boardCompatibility" value="com.silabs.board.none brd4340a brd4342a brd4339a brd4343q brd4343s brd2708a" />
+    <properties key="partCompatibility" value=" .*si917.* .*siwg917m111mgtba.* .*siwg917y121mgnb.* .*siwg917y121mgnxa.* .*siwg917m141xgtba.* .*siwg917y111mgab.* .*siwg917y111mgnba.* .*siwg917y111mgnxa.* .*siwg917m121xgtba.* .*siwg917m111xgtba.* .*siwg917m110lgtba.* .*siwg917y121mgaba.* .*siwg917y121mgaxa.*" />
+    <properties key="ideCompatibility" value="makefile-ide simplicity-ide visual-studio-code generic-template" />
+    <properties key="toolchainCompatibility" value="gcc llvm" />
+    <properties key="quality" value="production" />
+    <properties key="category" value="Example|Wi-Fi_BLE" />
+    <properties key="stockConfigCompatibility" value="com.silabs.ss.framework.project.toolchain.core.default" />
+    <properties key="sdkAndProtocolTags" value="" />
+    <properties key="readmeFiles" value="examples/snippets/wlan_ble/wifi_ble_station_ble_throughput_app_freertos/readme.md" />
+    <properties key="filters" value="Device\ Type|SoC Wireless\ Technology|Wi-Fi Wireless\ Technology|Bluetooth Project\ Difficulty|Advanced" />
+  </descriptors>
+  <descriptors name="wifi_ble_host_station_ble_throughput_app_freertos_spi" label="Wi-Fi Bluetooth LE - Host Station BLE Throughput App FreeRTOS (SPI)" description="Demonstrates how to measure Wi-Fi throughput while Bluetooth LE remains connected using Wi-Fi and Bluetooth LE with an external host connected over SPI.">
+    <properties key="namespace" value="template.uc" />
+    <properties key="keywords" value="universal\ configurator" />
+    <properties key="projectFilePaths" value="examples/snippets/wlan_ble/wifi_ble_station_ble_throughput_app_freertos/wifi_ble_host_station_ble_throughput_app_freertos_spi.slcp" />
+    <properties key="boardCompatibility" value="com.silabs.board.none brd4180a brd4180b brd4186c brd4120a" />
+    <properties key="partCompatibility" value=" mcu.arm.efr32.mg21.* mcu.arm.efr32.mg21.* mcu.arm.efr32.mg24.* mcu.arm.efr32.mg26.* mcu.arm.efr32.fg25.*" />
+    <properties key="ideCompatibility" value="makefile-ide simplicity-ide visual-studio-code generic-template" />
+    <properties key="toolchainCompatibility" value="gcc llvm" />
+    <properties key="quality" value="production" />
+    <properties key="category" value="Example|Wi-Fi_BLE" />
+    <properties key="stockConfigCompatibility" value="com.silabs.ss.framework.project.toolchain.core.default" />
+    <properties key="sdkAndProtocolTags" value="" />
+    <properties key="readmeFiles" value="examples/snippets/wlan_ble/wifi_ble_station_ble_throughput_app_freertos/readme.md" />
+    <properties key="filters" value="Device\ Type|Host Wireless\ Technology|Wi-Fi Wireless\ Technology|Bluetooth Project\ Difficulty|Advanced" />
+  </descriptors>
+  <descriptors name="wifi_ble_soc_out_of_box_demo_freertos" label="Wi-Fi Bluetooth LE - SoC Out of Box Demo FreeRTOS" description="Demonstrates how to explore Wi-Fi, Bluetooth LE, MCU peripherals, and NWP power save out of the box using Wi-Fi and Bluetooth LE.">
+    <properties key="namespace" value="template.uc" />
+    <properties key="keywords" value="universal\ configurator" />
+    <properties key="projectFilePaths" value="examples/snippets/wlan_ble/wifi_ble_out_of_box_demo_freertos/wifi_ble_soc_out_of_box_demo_freertos.slcp" />
+    <properties key="boardCompatibility" value="com.silabs.board.none brd2605a brd2605b brd2911a brd2708a brd4338a brd4342a brd4340a brd4343a brd4343b brd4343c brd4339a brd4339b brd4339c brd4339d brd4339e brd4340b brd4343q brd9084a brd9084b brd9084c brd9084d brd4343s" />
+    <properties key="partCompatibility" value=" .*si917.* .*siwg917y121mgnxa.* .*siwg917m111mgtba.* .*siwg917m141xgtba.* .*siwg917y111mgab.* .*siwg917y111mgnba.* .*siwg917m121xgtba.* .*siwg917m111xgtba.* .*siwg917m100mgtba.* .*siwg917m100xntba.* .*siwg917m110lgtba.* .*siwg917y110lgnba.* .*siwg917y110lgaba.* .*siwg917y111mgaxa.* .*siwg917y121mgaxa.*" />
+    <properties key="ideCompatibility" value="makefile-ide simplicity-ide visual-studio-code generic-template" />
+    <properties key="toolchainCompatibility" value="gcc llvm" />
+    <properties key="quality" value="production" />
+    <properties key="category" value="Example|Wi-Fi_BLE" />
+    <properties key="stockConfigCompatibility" value="com.silabs.ss.framework.project.toolchain.core.default" />
+    <properties key="sdkAndProtocolTags" value="" />
+    <properties key="readmeFiles" value="examples/snippets/wlan_ble/wifi_ble_out_of_box_demo_freertos/readme.md" />
+    <properties key="filters" value="Device\ Type|SoC Wireless\ Technology|Wi-Fi Wireless\ Technology|Bluetooth Project\ Difficulty|Intermediate" />
+  </descriptors>
+  <descriptors name="wifi_ble_soc_out_of_box_demo_freertos_psram" label="Wi-Fi Bluetooth LE - SoC Out of Box Demo FreeRTOS (PSRAM)" description="Demonstrates how to explore Wi-Fi, Bluetooth LE, MCU peripherals, and NWP power save out of the box using Wi-Fi and Bluetooth LE with PSRAM.">
+    <properties key="namespace" value="template.uc" />
+    <properties key="keywords" value="universal\ configurator" />
+    <properties key="projectFilePaths" value="examples/snippets/wlan_ble/wifi_ble_out_of_box_demo_freertos/wifi_ble_soc_out_of_box_demo_freertos_psram.slcp" />
+    <properties key="boardCompatibility" value="com.silabs.board.none brd4340a brd4342a brd4339a brd4343q brd4343s brd2708a" />
+    <properties key="partCompatibility" value=" .*si917.* .*siwg917m111mgtba.* .*siwg917y121mgnb.* .*siwg917y121mgnxa.* .*siwg917m141xgtba.* .*siwg917y111mgab.* .*siwg917y111mgnba.* .*siwg917m121xgtba.* .*siwg917m111xgtba.* .*siwg917m110lgtba.* .*siwg917y121mgaba.* .*siwg917y121mgaxa.*" />
+    <properties key="ideCompatibility" value="makefile-ide simplicity-ide visual-studio-code generic-template" />
+    <properties key="toolchainCompatibility" value="gcc llvm" />
+    <properties key="quality" value="production" />
+    <properties key="category" value="Example|Wi-Fi_BLE" />
+    <properties key="stockConfigCompatibility" value="com.silabs.ss.framework.project.toolchain.core.default" />
+    <properties key="sdkAndProtocolTags" value="" />
+    <properties key="readmeFiles" value="examples/snippets/wlan_ble/wifi_ble_out_of_box_demo_freertos/readme.md" />
+    <properties key="filters" value="Device\ Type|SoC Wireless\ Technology|Wi-Fi Wireless\ Technology|Bluetooth Project\ Difficulty|Intermediate" />
+  </descriptors>
+  <descriptors name="wifi_ble_soc_power_save_freertos" label="Wi-Fi Bluetooth LE - SoC Power Save FreeRTOS" description="Demonstrates how to configure Wi-Fi standby and Bluetooth LE connected power save in coexistence using Wi-Fi and Bluetooth LE.">
+    <properties key="namespace" value="template.uc" />
+    <properties key="keywords" value="universal\ configurator" />
+    <properties key="projectFilePaths" value="examples/snippets/wlan_ble/wifi_ble_power_save_freertos/wifi_ble_soc_power_save_freertos.slcp" />
+    <properties key="boardCompatibility" value="com.silabs.board.none brd2605a brd2605b brd2911a brd2708a brd4338a brd4342a brd4340a brd4343a brd4343b brd4343c brd4339b brd4339c brd4339d brd4339e brd4340b brd9084a brd9084b brd9084c brd9084d brd4343s" />
+    <properties key="partCompatibility" value=" .*si917.* .*siwg917y121mgnxa.* .*siwg917m111mgtba.* .*siwg917m141xgtba.* .*siwg917y111mgab.* .*siwg917y111mgnba.* .*siwg917m121xgtba.* .*siwg917m111xgtba.* .*siwg917m100mgtba.* .*siwg917m110lgtba.* .*siwg917y110lgnba.* .*siwg917y111mgaxa.* .*siwg917y121mgaxa.*" />
+    <properties key="ideCompatibility" value="makefile-ide simplicity-ide visual-studio-code generic-template" />
+    <properties key="toolchainCompatibility" value="gcc llvm" />
+    <properties key="quality" value="production" />
+    <properties key="category" value="Example|Wi-Fi_BLE" />
+    <properties key="stockConfigCompatibility" value="com.silabs.ss.framework.project.toolchain.core.default" />
+    <properties key="sdkAndProtocolTags" value="" />
+    <properties key="readmeFiles" value="examples/snippets/wlan_ble/wifi_ble_power_save_freertos/readme.md" />
+    <properties key="filters" value="Device\ Type|SoC Wireless\ Technology|Bluetooth Project\ Difficulty|Intermediate" />
+  </descriptors>
+  <descriptors name="wifi_ble_host_power_save_freertos_spi" label="Wi-Fi Bluetooth LE - Host Power Save FreeRTOS (SPI)" description="Demonstrates how to configure Wi-Fi standby and Bluetooth LE connected power save in coexistence using Wi-Fi and Bluetooth LE with an external host connected over SPI.">
+    <properties key="namespace" value="template.uc" />
+    <properties key="keywords" value="universal\ configurator" />
+    <properties key="projectFilePaths" value="examples/snippets/wlan_ble/wifi_ble_power_save_freertos/wifi_ble_host_power_save_freertos_spi.slcp" />
+    <properties key="boardCompatibility" value="com.silabs.board.none brd4180a brd4180b brd4186c brd4120a" />
+    <properties key="partCompatibility" value=" mcu.arm.efr32.mg21.* mcu.arm.efr32.mg21.* mcu.arm.efr32.mg24.* mcu.arm.efr32.mg26.* mcu.arm.efr32.fg25.*" />
+    <properties key="ideCompatibility" value="makefile-ide simplicity-ide visual-studio-code generic-template" />
+    <properties key="toolchainCompatibility" value="gcc llvm" />
+    <properties key="quality" value="production" />
+    <properties key="category" value="Example|Wi-Fi_BLE" />
+    <properties key="stockConfigCompatibility" value="com.silabs.ss.framework.project.toolchain.core.default" />
+    <properties key="sdkAndProtocolTags" value="" />
+    <properties key="readmeFiles" value="examples/snippets/wlan_ble/wifi_ble_power_save_freertos/readme.md" />
+    <properties key="filters" value="Device\ Type|Host Wireless\ Technology|Bluetooth Project\ Difficulty|Intermediate" />
+  </descriptors>
+  <descriptors name="wifi_ble_soc_power_save_freertos_psram" label="Wi-Fi Bluetooth LE - SoC Power Save FreeRTOS (PSRAM)" description="Demonstrates how to configure Wi-Fi standby and Bluetooth LE connected power save in coexistence using Wi-Fi and Bluetooth LE with PSRAM.">
+    <properties key="namespace" value="template.uc" />
+    <properties key="keywords" value="universal\ configurator" />
+    <properties key="projectFilePaths" value="examples/snippets/wlan_ble/wifi_ble_power_save_freertos/wifi_ble_soc_power_save_freertos_psram.slcp" />
+    <properties key="boardCompatibility" value="com.silabs.board.none brd4340a brd4342a brd4339a brd4343q brd4343s brd2708a" />
+    <properties key="partCompatibility" value=" .*si917.* .*siwg917m111mgtba.* .*siwg917y121mgnb.* .*siwg917y121mgnxa.* .*siwg917m141xgtba.* .*siwg917y111mgab.* .*siwg917y111mgnba.* .*siwg917m121xgtba.* .*siwg917m111xgtba.* .*siwg917m110lgtba.* .*siwg917y121mgaba.* .*siwg917y121mgaxa.*" />
+    <properties key="ideCompatibility" value="makefile-ide simplicity-ide visual-studio-code generic-template" />
+    <properties key="toolchainCompatibility" value="gcc llvm" />
+    <properties key="quality" value="production" />
+    <properties key="category" value="Example|Wi-Fi_BLE" />
+    <properties key="stockConfigCompatibility" value="com.silabs.ss.framework.project.toolchain.core.default" />
+    <properties key="sdkAndProtocolTags" value="" />
+    <properties key="readmeFiles" value="examples/snippets/wlan_ble/wifi_ble_power_save_freertos/readme.md" />
+    <properties key="filters" value="Device\ Type|SoC Wireless\ Technology|Bluetooth Project\ Difficulty|Intermediate" />
+  </descriptors>
+  <descriptors name="wifi_ble_soc_unified_coex_app_freertos" label="Wi-Fi Bluetooth LE - SoC Unified Coex App FreeRTOS" description="Demonstrates how to run Bluetooth LE multi-connection roles with data transfer across two central and eight peripheral connections in Wi-Fi coexistence mode, while running AWS MQTT using Wi-Fi and Bluetooth LE.">
+    <properties key="namespace" value="template.uc" />
+    <properties key="keywords" value="universal\ configurator" />
+    <properties key="projectFilePaths" value="examples/snippets/wlan_ble/wifi_ble_unified_coex_app_freertos/wifi_ble_soc_unified_coex_app_freertos.slcp" />
+    <properties key="boardCompatibility" value="com.silabs.board.none brd2605a brd2605b brd4338a brd4342a brd4340a brd4339b brd4339c brd4339d brd4339e brd4343a brd4343b brd4343c brd4343q brd9084a brd9084b brd9084c brd9084d brd4343s brd2708a brd2911a" />
+    <properties key="partCompatibility" value=" .*si917.* .*siwg917m111mgtba.* .*siwg917m141xgtba.* .*siwg917y111mgab.* .*siwg917y111mgnba.* .*siwg917y121mgnb.* .*siwg917m121xgtba.* .*siwg917m111xgtba.* .*siwg917m100mgtba.* .*siwg917m100xntba.* .*siwg917m110lgtba.* .*siwg917y110lgnba.* .*siwg917y111mgaxa.* .*siwg917y121mgnxa.* .*siwg917y111mgnxa.* .*siwg917y121mgaxa.*" />
+    <properties key="ideCompatibility" value="makefile-ide simplicity-ide visual-studio-code generic-template" />
+    <properties key="toolchainCompatibility" value="gcc llvm" />
+    <properties key="quality" value="production" />
+    <properties key="category" value="Example|BLE" />
+    <properties key="stockConfigCompatibility" value="com.silabs.ss.framework.project.toolchain.core.default" />
+    <properties key="sdkAndProtocolTags" value="" />
+    <properties key="readmeFiles" value="examples/snippets/wlan_ble/wifi_ble_unified_coex_app_freertos/readme.md" />
+    <properties key="filters" value="Device\ Type|SoC Wireless\ Technology|Wi-Fi Wireless\ Technology|Bluetooth Project\ Difficulty|Advanced" />
+  </descriptors>
+  <descriptors name="wifi_ble_host_unified_coex_app_freertos_spi" label="Wi-Fi Bluetooth LE - Host Unified Coex App FreeRTOS (SPI)" description="Demonstrates how to run Bluetooth LE multi-connection roles with data transfer across two central and eight peripheral connections in Wi-Fi coexistence mode, while running AWS MQTT using Wi-Fi and Bluetooth LE with an external host connected over SPI.">
+    <properties key="namespace" value="template.uc" />
+    <properties key="keywords" value="universal\ configurator" />
+    <properties key="projectFilePaths" value="examples/snippets/wlan_ble/wifi_ble_unified_coex_app_freertos/wifi_ble_host_unified_coex_app_freertos_spi.slcp" />
+    <properties key="boardCompatibility" value="com.silabs.board.none brd4180a brd4180b brd4186c brd4120a" />
+    <properties key="partCompatibility" value=" mcu.arm.efr32.mg21.* mcu.arm.efr32.mg21.* mcu.arm.efr32.mg24.* mcu.arm.efr32.mg26.* mcu.arm.efr32.fg25.*" />
+    <properties key="ideCompatibility" value="makefile-ide simplicity-ide visual-studio-code generic-template" />
+    <properties key="toolchainCompatibility" value="gcc llvm" />
+    <properties key="quality" value="production" />
+    <properties key="category" value="Example|BLE" />
+    <properties key="stockConfigCompatibility" value="com.silabs.ss.framework.project.toolchain.core.default" />
+    <properties key="sdkAndProtocolTags" value="" />
+    <properties key="readmeFiles" value="examples/snippets/wlan_ble/wifi_ble_unified_coex_app_freertos/readme.md" />
+    <properties key="filters" value="Device\ Type|Host Wireless\ Technology|Wi-Fi Wireless\ Technology|Bluetooth Project\ Difficulty|Advanced" />
+  </descriptors>
+  <descriptors name="wifi_ble_soc_unified_coex_app_freertos_psram" label="Wi-Fi Bluetooth LE - SoC Unified Coex App FreeRTOS (PSRAM)" description="Demonstrates how to run Bluetooth LE multi-connection roles with data transfer across two central and eight peripheral connections in Wi-Fi coexistence mode, while running AWS MQTT using Wi-Fi and Bluetooth LE with PSRAM.">
+    <properties key="namespace" value="template.uc" />
+    <properties key="keywords" value="universal\ configurator" />
+    <properties key="projectFilePaths" value="examples/snippets/wlan_ble/wifi_ble_unified_coex_app_freertos/wifi_ble_soc_unified_coex_app_freertos_psram.slcp" />
+    <properties key="boardCompatibility" value="com.silabs.board.none brd4340a brd4342a brd4339a brd4343q brd4343s brd2708a" />
+    <properties key="partCompatibility" value=" .*si917.* .*siwg917m111mgtba.* .*siwg917y121mgnb.* .*siwg917y121mgnxa.* .*siwg917m141xgtba.* .*siwg917y111mgab.* .*siwg917y111mgnba.* .*siwg917m121xgtba.* .*siwg917m111xgtba.* .*siwg917m110lgtba.* .*siwg917y121mgaba.* .*siwg917y121mgaxa.*" />
+    <properties key="ideCompatibility" value="makefile-ide simplicity-ide visual-studio-code generic-template" />
+    <properties key="toolchainCompatibility" value="gcc llvm" />
+    <properties key="quality" value="production" />
+    <properties key="category" value="Example|BLE" />
+    <properties key="stockConfigCompatibility" value="com.silabs.ss.framework.project.toolchain.core.default" />
+    <properties key="sdkAndProtocolTags" value="" />
+    <properties key="readmeFiles" value="examples/snippets/wlan_ble/wifi_ble_unified_coex_app_freertos/readme.md" />
+    <properties key="filters" value="Device\ Type|SoC Wireless\ Technology|Wi-Fi Wireless\ Technology|Bluetooth Project\ Difficulty|Advanced" />
+  </descriptors>
+  <descriptors name="wifi_ble_soc_throughput_ble_dual_role_freertos" label="Wi-Fi Bluetooth LE - SoC Throughput BLE Dual Role FreeRTOS" description="Demonstrates how to measure Wi-Fi and Bluetooth LE throughput independently or concurrently using Wi-Fi and Bluetooth LE.">
+    <properties key="namespace" value="template.uc" />
+    <properties key="keywords" value="universal\ configurator" />
+    <properties key="projectFilePaths" value="examples/snippets/wlan_ble/wifi_ble_throughput_ble_dual_role_freertos/wifi_ble_soc_throughput_ble_dual_role_freertos.slcp" />
+    <properties key="boardCompatibility" value="com.silabs.board.none brd2605a brd2605b brd2911a brd2708a brd4338a brd4342a brd4340a brd4343a brd4343b brd4343c brd4339b brd4339c brd4339d brd4339e brd4340b brd4343q brd9084a brd9084b brd9084c brd9084d brd4343s" />
+    <properties key="partCompatibility" value=" .*si917.* .*siwg917y121mgnxa.* .*siwg917m111mgtba.* .*siwg917m141xgtba.* .*siwg917y111mgab.* .*siwg917y111mgnba.* .*siwg917m121xgtba.* .*siwg917m111xgtba.* .*siwg917m100mgtba.* .*siwg917m110lgtba.* .*siwg917y110lgnba.* .*siwg917y111mgaxa.* .*siwg917y121mgaxa.*" />
+    <properties key="ideCompatibility" value="makefile-ide simplicity-ide visual-studio-code generic-template" />
+    <properties key="toolchainCompatibility" value="gcc llvm" />
+    <properties key="quality" value="production" />
+    <properties key="category" value="Example|Wi-Fi_BLE" />
+    <properties key="stockConfigCompatibility" value="com.silabs.ss.framework.project.toolchain.core.default" />
+    <properties key="sdkAndProtocolTags" value="" />
+    <properties key="readmeFiles" value="examples/snippets/wlan_ble/wifi_ble_throughput_ble_dual_role_freertos/readme.md" />
+    <properties key="filters" value="Device\ Type|SoC Wireless\ Technology|Bluetooth Project\ Difficulty|Advanced" />
+  </descriptors>
+  <descriptors name="wifi_ble_soc_throughput_ble_dual_role_freertos_psram" label="Wi-Fi Bluetooth LE - SoC Throughput BLE Dual Role FreeRTOS (PSRAM)" description="Demonstrates how to measure Wi-Fi and Bluetooth LE throughput independently or concurrently using Wi-Fi and Bluetooth LE with PSRAM.">
+    <properties key="namespace" value="template.uc" />
+    <properties key="keywords" value="universal\ configurator" />
+    <properties key="projectFilePaths" value="examples/snippets/wlan_ble/wifi_ble_throughput_ble_dual_role_freertos/wifi_ble_soc_throughput_ble_dual_role_freertos_psram.slcp" />
+    <properties key="boardCompatibility" value="com.silabs.board.none brd4340a brd4342a brd4339a brd4343q brd4343s brd2708a" />
+    <properties key="partCompatibility" value=" .*si917.* .*siwg917m111mgtba.* .*siwg917y121mgnb.* .*siwg917y121mgnxa.* .*siwg917m141xgtba.* .*siwg917y111mgab.* .*siwg917y111mgnba.* .*siwg917m121xgtba.* .*siwg917m111xgtba.* .*siwg917m110lgtba.* .*siwg917y121mgaba.* .*siwg917y121mgaxa.*" />
+    <properties key="ideCompatibility" value="makefile-ide simplicity-ide visual-studio-code generic-template" />
+    <properties key="toolchainCompatibility" value="gcc llvm" />
+    <properties key="quality" value="production" />
+    <properties key="category" value="Example|Wi-Fi_BLE" />
+    <properties key="stockConfigCompatibility" value="com.silabs.ss.framework.project.toolchain.core.default" />
+    <properties key="sdkAndProtocolTags" value="" />
+    <properties key="readmeFiles" value="examples/snippets/wlan_ble/wifi_ble_throughput_ble_dual_role_freertos/readme.md" />
+    <properties key="filters" value="Device\ Type|SoC Wireless\ Technology|Bluetooth Project\ Difficulty|Advanced" />
+  </descriptors>
+  <descriptors name="wifi_ble_host_throughput_ble_dual_role_freertos_spi" label="Wi-Fi Bluetooth LE - Host Throughput BLE Dual Role FreeRTOS (SPI)" description="Demonstrates how to measure Wi-Fi and Bluetooth LE throughput independently or concurrently using Wi-Fi and Bluetooth LE with an external host connected over SPI.">
+    <properties key="namespace" value="template.uc" />
+    <properties key="keywords" value="universal\ configurator" />
+    <properties key="projectFilePaths" value="examples/snippets/wlan_ble/wifi_ble_throughput_ble_dual_role_freertos/wifi_ble_host_throughput_ble_dual_role_freertos_spi.slcp" />
+    <properties key="boardCompatibility" value="com.silabs.board.none brd4180a brd4180b brd4186c brd4120a" />
+    <properties key="partCompatibility" value=" mcu.arm.efr32.mg21.* mcu.arm.efr32.mg21.* mcu.arm.efr32.mg24.* mcu.arm.efr32.mg26.* mcu.arm.efr32.fg25.*" />
+    <properties key="ideCompatibility" value="makefile-ide simplicity-ide visual-studio-code generic-template" />
+    <properties key="toolchainCompatibility" value="gcc llvm" />
+    <properties key="quality" value="production" />
+    <properties key="category" value="Example|Wi-Fi_BLE" />
+    <properties key="stockConfigCompatibility" value="com.silabs.ss.framework.project.toolchain.core.default" />
+    <properties key="sdkAndProtocolTags" value="" />
+    <properties key="readmeFiles" value="examples/snippets/wlan_ble/wifi_ble_throughput_ble_dual_role_freertos/readme.md" />
+    <properties key="filters" value="Device\ Type|Host Wireless\ Technology|Wi-Fi Wireless\ Technology|Bluetooth Project\ Difficulty|Advanced" />
+  </descriptors>
+  <descriptors name="wifi_ble_host_station_ble_provisioning_aws_freertos_spi" label="Wi-Fi Bluetooth LE - Host Station BLE Provisioning AWS FreeRTOS (SPI)" description="Demonstrates how to provision Wi-Fi over Bluetooth LE and communicate with AWS IoT over MQTT using Wi-Fi and Bluetooth LE with an external host connected over SPI.">
+    <properties key="namespace" value="template.uc" />
+    <properties key="keywords" value="universal\ configurator" />
+    <properties key="projectFilePaths" value="examples/snippets/wlan_ble/wifi_ble_station_ble_provisioning_aws_freertos/wifi_ble_host_station_ble_provisioning_aws_freertos_spi.slcp" />
+    <properties key="boardCompatibility" value="com.silabs.board.none brd4180a brd4180b brd4186c brd4120a" />
+    <properties key="partCompatibility" value=" mcu.arm.efr32.mg21.* mcu.arm.efr32.mg21.* mcu.arm.efr32.mg24.* mcu.arm.efr32.mg26.* mcu.arm.efr32.fg25.*" />
+    <properties key="ideCompatibility" value="makefile-ide simplicity-ide visual-studio-code generic-template" />
+    <properties key="toolchainCompatibility" value="gcc llvm" />
+    <properties key="quality" value="production" />
+    <properties key="category" value="Example|Wi-Fi_BLE" />
+    <properties key="stockConfigCompatibility" value="com.silabs.ss.framework.project.toolchain.core.default" />
+    <properties key="sdkAndProtocolTags" value="" />
+    <properties key="readmeFiles" value="examples/snippets/wlan_ble/wifi_ble_station_ble_provisioning_aws_freertos/readme.md" />
+    <properties key="filters" value="Device\ Type|Host Wireless\ Technology|Wi-Fi Wireless\ Technology|Bluetooth Project\ Difficulty|Intermediate" />
+  </descriptors>
+  <descriptors name="wifi_ble_soc_station_ble_provisioning_aws_freertos" label="Wi-Fi Bluetooth LE - SoC Station BLE Provisioning AWS FreeRTOS" description="Demonstrates how to provision Wi-Fi over Bluetooth LE and communicate with AWS IoT over MQTT using Wi-Fi and Bluetooth LE.">
+    <properties key="namespace" value="template.uc" />
+    <properties key="keywords" value="universal\ configurator" />
+    <properties key="projectFilePaths" value="examples/snippets/wlan_ble/wifi_ble_station_ble_provisioning_aws_freertos/wifi_ble_soc_station_ble_provisioning_aws_freertos.slcp" />
+    <properties key="boardCompatibility" value="com.silabs.board.none brd2605a brd2605b brd2911a brd2708a brd4338a brd4342a brd4340a brd4339a brd4339b brd4339c brd4339d brd4339e brd4340b brd4343a brd4343q brd9084a brd9084b brd9084c brd9084d brd4343s brd4343c" />
+    <properties key="partCompatibility" value=" .*si917.* .*siwg917y121mgnxa.* .*siwg917m111mgtba.* .*siwg917m141xgtba.* .*siwg917y111mgab.* .*siwg917y111mgnba.* .*siwg917m121xgtba.* .*siwg917m111xgtba.* .*siwg917m100mgtba.* .*siwg917m110lgtba.* .*siwg917y110lgnba.* .*siwg917y110lgaba.* .*siwg917y111mgaxa.* .*siwg917y121mgaxa.*" />
+    <properties key="ideCompatibility" value="makefile-ide simplicity-ide visual-studio-code generic-template" />
+    <properties key="toolchainCompatibility" value="gcc llvm" />
+    <properties key="quality" value="production" />
+    <properties key="category" value="Example|Wi-Fi_BLE" />
+    <properties key="stockConfigCompatibility" value="com.silabs.ss.framework.project.toolchain.core.default" />
+    <properties key="sdkAndProtocolTags" value="" />
+    <properties key="readmeFiles" value="examples/snippets/wlan_ble/wifi_ble_station_ble_provisioning_aws_freertos/readme.md" />
+    <properties key="filters" value="Device\ Type|SoC Wireless\ Technology|Wi-Fi Wireless\ Technology|Bluetooth Project\ Difficulty|Intermediate" />
+  </descriptors>
+  <descriptors name="wifi_ble_host_station_ble_provisioning_aws_freertos_uart" label="Wi-Fi Bluetooth LE - Host Station BLE Provisioning AWS FreeRTOS (UART)" description="Demonstrates how to provision Wi-Fi over Bluetooth LE and communicate with AWS IoT over MQTT using Wi-Fi and Bluetooth LE with an external host connected over UART.">
+    <properties key="namespace" value="template.uc" />
+    <properties key="keywords" value="universal\ configurator" />
+    <properties key="projectFilePaths" value="examples/snippets/wlan_ble/wifi_ble_station_ble_provisioning_aws_freertos/wifi_ble_host_station_ble_provisioning_aws_freertos_uart.slcp" />
+    <properties key="boardCompatibility" value="com.silabs.board.none brd4180a brd4180b brd4186c brd4120a" />
+    <properties key="partCompatibility" value=" mcu.arm.efr32.mg21.* mcu.arm.efr32.mg21.* mcu.arm.efr32.mg24.* mcu.arm.efr32.mg26.* mcu.arm.efr32.fg25.*" />
+    <properties key="ideCompatibility" value="makefile-ide simplicity-ide visual-studio-code generic-template" />
+    <properties key="toolchainCompatibility" value="gcc llvm" />
+    <properties key="quality" value="production" />
+    <properties key="category" value="Example|Wi-Fi_BLE" />
+    <properties key="stockConfigCompatibility" value="com.silabs.ss.framework.project.toolchain.core.default" />
+    <properties key="sdkAndProtocolTags" value="" />
+    <properties key="readmeFiles" value="examples/snippets/wlan_ble/wifi_ble_station_ble_provisioning_aws_freertos/readme.md" />
+    <properties key="filters" value="Device\ Type|Host Wireless\ Technology|Wi-Fi Wireless\ Technology|Bluetooth Project\ Difficulty|Intermediate" />
+  </descriptors>
+  <descriptors name="wifi_ble_soc_station_ble_provisioning_aws_freertos_psram" label="Wi-Fi Bluetooth LE - SoC Station BLE Provisioning AWS FreeRTOS (PSRAM)" description="Demonstrates how to provision Wi-Fi over Bluetooth LE and communicate with AWS IoT over MQTT using Wi-Fi and Bluetooth LE with PSRAM.">
+    <properties key="namespace" value="template.uc" />
+    <properties key="keywords" value="universal\ configurator" />
+    <properties key="projectFilePaths" value="examples/snippets/wlan_ble/wifi_ble_station_ble_provisioning_aws_freertos/wifi_ble_soc_station_ble_provisioning_aws_freertos_psram.slcp" />
+    <properties key="boardCompatibility" value="com.silabs.board.none brd4340a brd4342a brd4339a brd4343q brd4343s brd2708a" />
+    <properties key="partCompatibility" value=" .*si917.* .*siwg917m111mgtba.* .*siwg917y121mgnb.* .*siwg917y121mgnxa.* .*siwg917m141xgtba.* .*siwg917y111mgab.* .*siwg917y111mgnba.* .*siwg917m121xgtba.* .*siwg917m111xgtba.* .*siwg917m110lgtba.* .*siwg917y121mgaba.* .*siwg917y121mgaxa.*" />
+    <properties key="ideCompatibility" value="makefile-ide simplicity-ide visual-studio-code generic-template" />
+    <properties key="toolchainCompatibility" value="gcc llvm" />
+    <properties key="quality" value="production" />
+    <properties key="category" value="Example|Wi-Fi_BLE" />
+    <properties key="stockConfigCompatibility" value="com.silabs.ss.framework.project.toolchain.core.default" />
+    <properties key="sdkAndProtocolTags" value="" />
+    <properties key="readmeFiles" value="examples/snippets/wlan_ble/wifi_ble_station_ble_provisioning_aws_freertos/readme.md" />
+    <properties key="filters" value="Device\ Type|SoC Wireless\ Technology|Wi-Fi Wireless\ Technology|Bluetooth Project\ Difficulty|Intermediate" />
+  </descriptors>
+  <descriptors name="wifi_ble_soc_provisioning_aws_devkit_freertos" label="Wi-Fi Bluetooth LE - SoC Provisioning AWS Devkit FreeRTOS" description="Demonstrates how to provision Wi-Fi over Bluetooth LE and communicate with AWS IoT over MQTT on a DevKit using Wi-Fi and Bluetooth LE.">
+    <properties key="namespace" value="template.uc" />
+    <properties key="keywords" value="universal\ configurator" />
+    <properties key="projectFilePaths" value="examples/snippets/wlan_ble/wifi_ble_provisioning_aws_devkit_freertos/wifi_ble_soc_provisioning_aws_devkit_freertos.slcp" />
+    <properties key="boardCompatibility" value="com.silabs.board.none brd2605a brd2605b" />
+    <properties key="ideCompatibility" value="makefile-ide simplicity-ide visual-studio-code generic-template" />
+    <properties key="toolchainCompatibility" value="gcc llvm" />
+    <properties key="quality" value="production" />
+    <properties key="category" value="Example|Wi-Fi_BLE" />
+    <properties key="stockConfigCompatibility" value="com.silabs.ss.framework.project.toolchain.core.default" />
+    <properties key="sdkAndProtocolTags" value="" />
+    <properties key="readmeFiles" value="examples/snippets/wlan_ble/wifi_ble_provisioning_aws_devkit_freertos/readme.md" />
+    <properties key="filters" value="Device\ Type|SoC Wireless\ Technology|Wi-Fi Wireless\ Technology|Bluetooth Project\ Difficulty|Intermediate" />
+  </descriptors>
+  <descriptors name="wifi_ble_host_concurrent_nat_ble_provisioning_freertos_spi" label="Wi-Fi Bluetooth LE - Host Concurrent NAT BLE Provisioning FreeRTOS (SPI)" description="Demonstrates how to provision Wi-Fi over Bluetooth LE and enable concurrent AP+ STA modes with NAT to provide internet access to connected AP clients using Wi-Fi and Bluetooth LE with an external host connected over SPI.">
+    <properties key="namespace" value="template.uc" />
+    <properties key="keywords" value="universal\ configurator" />
+    <properties key="projectFilePaths" value="examples/snippets/wlan_ble/wifi_ble_concurrent_nat_ble_provisioning_freertos/wifi_ble_host_concurrent_nat_ble_provisioning_freertos_spi.slcp" />
+    <properties key="boardCompatibility" value="com.silabs.board.none brd4180a brd4180b brd4186c brd4120a" />
+    <properties key="partCompatibility" value=" mcu.arm.efr32.mg21.* mcu.arm.efr32.mg21.* mcu.arm.efr32.mg24.* mcu.arm.efr32.mg26.* mcu.arm.efr32.fg25.*" />
+    <properties key="ideCompatibility" value="makefile-ide simplicity-ide visual-studio-code generic-template" />
+    <properties key="toolchainCompatibility" value="gcc llvm" />
+    <properties key="quality" value="production" />
+    <properties key="category" value="Example|Wi-Fi_BLE" />
+    <properties key="stockConfigCompatibility" value="com.silabs.ss.framework.project.toolchain.core.default" />
+    <properties key="sdkAndProtocolTags" value="" />
+    <properties key="readmeFiles" value="examples/snippets/wlan_ble/wifi_ble_concurrent_nat_ble_provisioning_freertos/readme.md" />
+    <properties key="filters" value="Device\ Type|Host Wireless\ Technology|Wi-Fi Wireless\ Technology|Bluetooth Project\ Difficulty|Intermediate" />
+  </descriptors>
+  <descriptors name="wifi_ble_soc_concurrent_nat_ble_provisioning_freertos" label="Wi-Fi Bluetooth LE - SoC Concurrent NAT BLE Provisioning FreeRTOS" description="Demonstrates how to provision Wi-Fi over Bluetooth LE and enable concurrent AP+ STA modes with NAT to provide internet access to connected AP clients using Wi-Fi and Bluetooth LE.">
+    <properties key="namespace" value="template.uc" />
+    <properties key="keywords" value="universal\ configurator" />
+    <properties key="projectFilePaths" value="examples/snippets/wlan_ble/wifi_ble_concurrent_nat_ble_provisioning_freertos/wifi_ble_soc_concurrent_nat_ble_provisioning_freertos.slcp" />
+    <properties key="boardCompatibility" value="com.silabs.board.none brd2605a brd2605b brd2911a brd2708a brd4338a brd4342a brd4340a brd4339a brd4339b brd4339c brd4339d brd4339e brd4340b brd4343a brd4343q brd9084a brd9084b brd9084c brd9084d brd4343s brd4343c" />
+    <properties key="partCompatibility" value=" .*si917.* .*siwg917y121mgnxa.* .*siwg917m111mgtba.* .*siwg917m141xgtba.* .*siwg917y111mgab.* .*siwg917y111mgnba.* .*siwg917m121xgtba.* .*siwg917m111xgtba.* .*siwg917m100mgtba.* .*siwg917m110lgtba.* .*siwg917y110lgnba.* .*siwg917y111mgaxa.* .*siwg917y121mgaxa.*" />
+    <properties key="ideCompatibility" value="makefile-ide simplicity-ide visual-studio-code generic-template" />
+    <properties key="toolchainCompatibility" value="gcc llvm" />
+    <properties key="quality" value="production" />
+    <properties key="category" value="Example|Wi-Fi_BLE" />
+    <properties key="stockConfigCompatibility" value="com.silabs.ss.framework.project.toolchain.core.default" />
+    <properties key="sdkAndProtocolTags" value="" />
+    <properties key="readmeFiles" value="examples/snippets/wlan_ble/wifi_ble_concurrent_nat_ble_provisioning_freertos/readme.md" />
+    <properties key="filters" value="Device\ Type|SoC Wireless\ Technology|Wi-Fi Wireless\ Technology|Bluetooth Project\ Difficulty|Intermediate" />
+  </descriptors>
+  <descriptors name="wireless_test_soc" label="Wi-Fi Coex - Wireless Test (SOC)" description="The Wireless Test application is a command-line interface (CLI) application designed to showcase various functionalities and capabilities of SiWx91x in different scenarios and configuration modes. It serves as a quick reference guide and a hands-on demonstration of SiWx91x core features for developers and users.">
+    <properties key="namespace" value="template.uc" />
+    <properties key="keywords" value="universal\ configurator" />
+    <properties key="projectFilePaths" value="examples/snippets/wireless_test/wireless_test_soc.slcp" />
+    <properties key="boardCompatibility" value="com.silabs.board.none brd2605a brd2605b brd2708a brd4338a brd4342a brd4340a brd4343a brd4343b brd4343c brd4339b brd4339c brd4339d brd4339e brd4340b brd9084a brd9084b brd9084c brd9084d brd4343s" />
+    <properties key="partCompatibility" value=" .*si917.* .*siwg917y121mgnxa.* .*siwg917m111mgtba.* .*siwg917m141xgtba.* .*siwg917y111mgab.* .*siwg917y111mgnba.* .*siwg917y121mgnb.* .*siwg917m121xgtba.* .*siwg917m111xgtba.* .*siwg917m100mgtba.* .*siwg917m110lgtba.* .*siwg917y110lgnba.* .*siwg917y111mgnba.* .*siwg917y110lgnba.* .*siwg917y121mgnba.* .*siwg917y111mgaba.* .*siwg917y110lgaba.* .*siwg917y121mgaba.* .*siwg917y121mgaxa.* .*siwg917y111mgaxa.*" />
+    <properties key="ideCompatibility" value="makefile-ide simplicity-ide visual-studio-code generic-template" />
+    <properties key="toolchainCompatibility" value="gcc llvm" />
+    <properties key="quality" value="production" />
+    <properties key="category" value="Example|Wi-Fi_BLE" />
+    <properties key="stockConfigCompatibility" value="com.silabs.ss.framework.project.toolchain.core.default" />
+    <properties key="sdkAndProtocolTags" value="" />
+    <properties key="readmeFiles" value="examples/snippets/wireless_test/readme.md" />
+    <properties key="filters" value="Device\ Type|SoC Wireless\ Technology|Wi-Fi Project\ Difficulty|Beginner" />
+  </descriptors>
+  <descriptors name="wireless_test_uart_ncp" label="Wi-Fi Coex - Wireless Test (UART NCP)" description="The Wireless Test application is a command-line interface (CLI) application designed to showcase various functionalities and capabilities of SiWx91x in different scenarios and configuration modes. It serves as a quick reference guide and a hands-on demonstration of SiWx91x core features for developers and users.">
+    <properties key="namespace" value="template.uc" />
+    <properties key="keywords" value="universal\ configurator" />
+    <properties key="projectFilePaths" value="examples/snippets/wireless_test/wireless_test_uart_ncp.slcp" />
+    <properties key="boardCompatibility" value="com.silabs.board.none brd4180a brd4180b brd4186c brd4120a" />
+    <properties key="partCompatibility" value=" mcu.arm.efr32.mg21.* mcu.arm.efr32.mg21.* mcu.arm.efr32.mg24.* mcu.arm.efr32.mg26.* mcu.arm.efr32.fg25.*" />
+    <properties key="ideCompatibility" value="makefile-ide simplicity-ide visual-studio-code generic-template" />
+    <properties key="toolchainCompatibility" value="gcc llvm" />
+    <properties key="quality" value="production" />
+    <properties key="category" value="Example|Wi-Fi_BLE" />
+    <properties key="stockConfigCompatibility" value="com.silabs.ss.framework.project.toolchain.core.default" />
+    <properties key="sdkAndProtocolTags" value="" />
+    <properties key="readmeFiles" value="examples/snippets/wireless_test/readme.md" />
+    <properties key="filters" value="Device\ Type|NCP Wireless\ Technology|Wi-Fi Project\ Difficulty|Beginner" />
+  </descriptors>
+  <descriptors name="wireless_test_ncp" label="Wi-Fi Coex - Wireless Test (NCP)" description="The Wireless Test application is a command-line interface (CLI) application designed to showcase various functionalities and capabilities of SiWx91x in different scenarios and configuration modes. It serves as a quick reference guide and a hands-on demonstration of SiWx91x core features for developers and users.">
+    <properties key="namespace" value="template.uc" />
+    <properties key="keywords" value="universal\ configurator" />
+    <properties key="projectFilePaths" value="examples/snippets/wireless_test/wireless_test_ncp.slcp" />
+    <properties key="boardCompatibility" value="com.silabs.board.none brd4180a brd4180b brd4186c brd4120a" />
+    <properties key="partCompatibility" value=" mcu.arm.efr32.mg21.* mcu.arm.efr32.mg21.* mcu.arm.efr32.mg24.* mcu.arm.efr32.mg26.* mcu.arm.efr32.fg25.*" />
+    <properties key="ideCompatibility" value="makefile-ide simplicity-ide visual-studio-code generic-template" />
+    <properties key="toolchainCompatibility" value="gcc llvm" />
+    <properties key="quality" value="production" />
+    <properties key="category" value="Example|Wi-Fi_BLE" />
+    <properties key="stockConfigCompatibility" value="com.silabs.ss.framework.project.toolchain.core.default" />
+    <properties key="sdkAndProtocolTags" value="" />
+    <properties key="readmeFiles" value="examples/snippets/wireless_test/readme.md" />
+    <properties key="filters" value="Device\ Type|NCP Wireless\ Technology|Wi-Fi Project\ Difficulty|Beginner" />
+  </descriptors>
+</model:MDescriptors>

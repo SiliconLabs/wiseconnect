@@ -1,0 +1,389 @@
+upgrade:
+  - sdk:
+      id: wiseconnect3_sdk
+      version: "3.5.0"
+    component:
+      - trigger: debug_ulp_component
+        description: >
+                                
+        status: automatic  
+        add:
+           - pm_ps2_component
+      - trigger: comparator_ulp_component
+        description: >
+                   
+        status: automatic  
+        add:
+           - pm_ps2_component
+      - trigger: dac_ulp_component
+        description: >
+                  
+        status: automatic  
+        add:
+           - pm_ps2_component
+      - trigger: timer_ulp_component
+        description: >
+                   
+        status: automatic  
+        add:
+           - pm_ps2_component
+      - trigger: calender_ulp_component
+        description: >
+                   
+        status: automatic  
+        add:
+           - pm_ps2_component
+      - trigger: bod_ulp_component
+        description: >
+                      
+        status: automatic  
+        add:
+           - pm_ps2_component
+      - trigger: adc_ulp_component
+        description: >
+                       
+        status: automatic  
+        add:
+           - pm_ps2_component
+      - trigger: cts_ulp_component
+        description: >
+                      
+        status: automatic  
+        add:
+           - pm_ps2_component
+      - trigger: dma_ulp_component
+        description: >
+                          
+        status: automatic  
+        add:
+           - pm_ps2_component
+      - trigger: gpio_npss_component
+        description: >
+                                
+        status: automatic  
+        add:
+           - pm_ps2_component
+      - trigger: gpio_ulp_component
+        description: >
+                               
+        status: automatic  
+        add:
+           - pm_ps2_component
+      - trigger: i2c_ulp_component
+        description: >
+                             
+        status: automatic  
+        add:
+           - pm_ps2_component
+      - trigger: i2s_ulp_component
+        description: >
+                             
+        status: automatic  
+        add:
+           - pm_ps2_component
+      - trigger: wdt_ulp_component
+        description: >
+                               
+        status: automatic  
+        add:
+           - pm_ps2_component
+      - trigger: usart_ulp_component
+        description: >
+                                    
+        status: automatic  
+        add:
+           - pm_ps2_component
+      - trigger: sysrtc_ulp_component
+        description: >
+                                
+        status: automatic  
+        add:
+           - pm_ps2_component
+      - trigger: user_files
+        description: >
+                                   
+        status: automatic  
+        add:
+           - pm_ps2_component
+      - trigger: ssi_ulp_component
+        description: >
+                                 
+        status: automatic  
+        add:
+           - pm_ps2_component
+      - script: upgrade_script.lua
+        description: >
+                          
+  - sdk:
+      id: wiseconnect3_sdk
+      version: "4.0.0"
+    component:
+      - trigger: wiseconnect3_common
+        description: >
+                                
+        status: automatic  
+        add:
+           - wiseconnect_common
+        remove:
+           - wiseconnect3_common
+      - trigger: wiseconnect3_logger
+        description: >
+                                
+        status: automatic  
+        add:
+           - wiseconnect_logger
+        remove:
+           - wiseconnect3_logger
+      - trigger: sl_si91x_littlefs_common_flash
+        description: >
+                      Adding freertos_heap_4 component          
+        status: automatic  
+        add:
+           - sl_si91x_freertos_heap4_for_littlefs
+      - script: upgrade_wireless_component_for_common_flash.lua
+        description: >
+          Restore wireless components for common-flash NVM3 and LittleFS.
+  - sdk:
+      id: wiseconnect3_sdk
+      vendor: silabs
+      version: "4.1.4"
+    component:
+      - trigger: psram_aps6404l_sqh
+        description: >
+                                
+        status: automatic  
+        remove:
+           - psram_aps6404l_sqh
+      - trigger: sl_si91x_basic_buffers
+        description: >
+          The 'Basic Buffer Manager' component is deprecated with a deprecation period of 18 months. 
+          Its replacement, 'Buffer Manager', is pulled in automatically 
+          when you select the 'Wi-Fi' component.
+        status: automatic
+      - trigger: sl_si91x_mem_pool_buffers
+        description: >
+          The 'Memory Pool Buffer' component is deprecated with a deprecation period of 18 months. 
+          Its replacement, 'Buffer Manager', is pulled in automatically 
+          when you select the 'Wi-Fi' component.
+        status: automatic
+      - trigger: sl_si91x_mem_pool_buffers_with_quota
+        description: >
+          The 'Memory Pool Buffer With Quota' component is deprecated with a deprecation period of 18 months. 
+          Its replacement, 'Buffer Manager', is pulled in automatically 
+          when you select the 'Wi-Fi' component.
+        status: automatic
+      - script: upgrade_wiseconnect_ctm.lua
+        description: >
+          Migrate nvm3_network_config_manager and nvm3_credential_manager to flash (CTM) variants.
+  - sdk:
+      id: wiseconnect3_sdk
+      vendor: silabs
+      version: "4.2.0"
+    component:
+      # Deleted simplicity_sdk 2026.12 crypto components must be removed
+      # automatically for wiseconnect 4.2.0 projects, otherwise regenerate
+      # fails the spec-v8 "dangling component reference" gate in CI/CD flows
+      # where --verified is not passed. Mirrors the user_verification rules
+      # in simplicity_sdk/platform_core/platform/security/component/upgrade.slcu
+      # but forces the removal so the upgrade is self-healing.
+      - trigger: mbedtls_ecc_secp192r1
+        description: >
+          Removed mbedtls_ecc_secp192r1. secp192r1 is no longer supported in
+          Mbed TLS 4 / TF-PSA-Crypto. Select a supported curve if needed.
+        status: automatic
+        remove:
+          - id: mbedtls_ecc_secp192r1
+      - trigger: mbedtls_ecc_secp224r1
+        description: >
+          Removed mbedtls_ecc_secp224r1. secp224r1 is no longer supported as a
+          public ECC component in Mbed TLS 4 / TF-PSA-Crypto. Select a supported
+          curve if needed.
+        status: automatic
+        remove:
+          - id: mbedtls_ecc_secp224r1
+      - trigger: psa_crypto_ecc_secp192r1
+        description: >
+          Removed psa_crypto_ecc_secp192r1. secp192r1 is no longer supported in
+          Mbed TLS 4 / TF-PSA-Crypto. Select a supported curve if needed.
+        status: automatic
+        remove:
+          - id: psa_crypto_ecc_secp192r1
+      - trigger: psa_crypto_ecc_secp224r1
+        description: >
+          Removed psa_crypto_ecc_secp224r1. secp224r1 is no longer supported as
+          a public PSA ECC component in Mbed TLS 4 / TF-PSA-Crypto. Select a
+          supported curve if needed.
+        status: automatic
+        remove:
+          - id: psa_crypto_ecc_secp224r1
+      # SHA3 was split out of sl_si91x_sha into its own component
+      # (sl_si91x_sha3) in wiseconnect 4.2.0. Projects that previously relied
+      # on sl_si91x_sha for sl_si91x_sha3.h (e.g. crypto_sha3 example) fail
+      # to build after upgrade. Pull the new component automatically.
+      - trigger: sl_si91x_sha
+        description: >
+          SHA3 split out of sl_si91x_sha into sl_si91x_sha3 in 4.2.0. Add
+          the new component so projects that include sl_si91x_sha3.h keep
+          building.
+        status: automatic
+        add:
+          - id: sl_si91x_sha3
+            package: wiseconnect3_sdk
+            vendor: silabs
+      # Logger-backend examples ship basic_credential_manager without
+      # basic_network_config_manager / network_manager. After upgrade,
+      # sl_si91x_socket (re-pointed into simplicity_sdk) includes
+      # sli_net_utility.h, which is only exposed from sl_si91x_wireless
+      # when network_manager is selected. Pull the network-config manager
+      # so network_manager is resolved and the header is available.
+      # Blast radius: only 1 of 390 4.1.x examples has
+      # basic_credential_manager without basic_network_config_manager.
+      - trigger: basic_credential_manager
+        description: >
+          Projects that select basic_credential_manager without
+          basic_network_config_manager miss network_manager, so
+          sli_net_utility.h is not exposed and builds fail after the
+          Socket re-point. Add basic_network_config_manager to restore
+          the network_manager dependency.
+        status: automatic
+        add:
+          - id: basic_network_config_manager
+            package: wiseconnect3_sdk
+            vendor: silabs
+      - trigger: iostream_si91x
+        description: >
+          iostream_si91x no longer depends on iostream_retarget_stdio.
+          Automatically add iostream_retarget_stdio for
+          projects that use iostream_si91x after SDK upgrade.
+        status: automatic
+        remove:
+          - iostream_retarget_stdio
+        add:
+          - id: iostream_retarget_stdio
+            package: simplicity_sdk
+            vendor: silabs
+      - trigger: si91x_log_backend_uart
+        description: >
+        status: automatic
+        remove:
+          - si91x_log_backend_uart
+        add:
+          - id: si91x_log_iostream_formatted
+            package: wiseconnect3_sdk
+            vendor: silabs
+          - id: iostream_rtt_si91x
+            package: wiseconnect3_sdk
+            vendor: silabs
+          - id: event_handler
+            package: simplicity_sdk
+            vendor: silabs
+      - trigger: sl_si91x_littlefs_common_flash
+        description: >
+          Restore wireless components for common-flash LittleFS.
+        status: automatic
+        add:
+          - wifi
+          - sl_si91x_wireless
+          - network_manager
+          - basic_network_config_manager
+          - wifi_resources
+      - trigger: sl_si91x_fw_fallback
+        description: >
+          Preserve the internal network stack for firmware-fallback applications.
+        status: automatic
+        add:
+          - sl_si91x_internal_stack
+      - script: upgrade_wireless_component_for_common_flash.lua
+        description: >
+          Restore wireless components removed from common-flash NVM3 and LittleFS.
+      - trigger: sl_si91x_asynchronous_socket
+        description: >
+          'Asynchronous Socket' moved from the WiSeConnect wifi package into
+          Simplicity SDK network_stack_sdk. The selection is re-pointed at the
+          Simplicity SDK package.
+        status: automatic
+        remove:
+          - sl_si91x_asynchronous_socket
+        add:
+          - id: sl_si91x_asynchronous_socket
+            package: simplicity_sdk
+            vendor: silabs
+      - trigger: sl_si91x_socket
+        description: >
+          'Socket' moved from the WiSeConnect wifi package into Simplicity SDK
+          network_stack_sdk. The selection is re-pointed at the Simplicity SDK
+          package.
+        status: automatic
+        remove:
+          - sl_si91x_socket
+        add:
+          - id: sl_si91x_socket
+            package: simplicity_sdk
+            vendor: silabs
+      - trigger: bsd_socket
+        description: >
+          'BSD Socket' moved from the WiSeConnect wifi package into Simplicity
+          SDK network_stack_sdk. The selection is re-pointed at the Simplicity
+          SDK package.
+        status: automatic
+        remove:
+          - bsd_socket
+        add:
+          - id: bsd_socket
+            package: simplicity_sdk
+            vendor: silabs
+      - trigger: bsd_socket_api
+        description: >
+          'BSD Socket API' moved from the WiSeConnect wifi package into
+          Simplicity SDK network_stack_sdk. The selection is re-pointed at the
+          Simplicity SDK package.
+        status: automatic
+        remove:
+          - bsd_socket_api
+        add:
+          - id: bsd_socket_api
+            package: simplicity_sdk
+            vendor: silabs
+      - trigger: sl_websocket_client
+        description: >
+          'Websocket Client' moved from the WiSeConnect wifi package into
+          Simplicity SDK network_stack_sdk. The selection is re-pointed at the
+          Simplicity SDK package.
+        status: automatic
+        remove:
+          - sl_websocket_client
+        add:
+          - id: sl_websocket_client
+            package: simplicity_sdk
+            vendor: silabs
+      - trigger: paho_mqtt_embedded
+        description: >
+          'paho_mqtt_embedded' moved from the WiSeConnect wifi package into
+          Simplicity SDK network_stack. The selection is re-pointed at the
+          Simplicity SDK package.
+        status: automatic
+        remove:
+          - paho_mqtt_embedded
+        add:
+          - id: paho_mqtt_embedded
+            package: simplicity_sdk
+            vendor: silabs
+      - trigger: paho_mqtt_embedded_dual_stack
+        description: >
+          'paho_mqtt_embedded_dual_stack' moved from the WiSeConnect wifi package
+          into Simplicity SDK network_stack. The selection is re-pointed at the
+          Simplicity SDK package.
+        status: automatic
+        remove:
+          - paho_mqtt_embedded_dual_stack
+        add:
+          - id: paho_mqtt_embedded_dual_stack
+            package: simplicity_sdk
+            vendor: silabs
+      - trigger: wisun_br_si91x
+        description: >
+          WiSUN BR Wi-Fi backhaul provides sl_si91x_network_stack. Cancel any
+          sl_si91x_internal_stack pinned by earlier 4.2.0 migration rules.
+        status: automatic
+        remove:
+          - sl_si91x_internal_stack

@@ -1,0 +1,87 @@
+project_name: siwx91x_bluetooth_le_soc_unified_freertos
+package: bluetooth_le_siwx91x_app
+quality: production
+label: SiWx91x Bluetooth LE - SoC Unified FreeRTOS
+category: Example|BLE
+description: 'Demonstrates a unified framework with modular GAP, GATT Server/Client, SMP, Legacy Advertising, Scanning, with BLE co-existence, using SiWx91x Bluetooth LE.
+
+  '
+filter:
+- name: Wireless Technology
+  value:
+  - BLE
+- name: Device Type
+  value:
+  - SoC
+- name: Project Difficulty
+  value:
+  - Advanced
+- name: Quality
+  value:
+  - Production
+source:
+- path: app.c
+include:
+- path: .
+  file_list:
+  - path: app.h
+  - path: ble_config.h
+component:
+- id: sl_main
+- id: freertos
+- id: freertos_heap_3
+- id: memory_manager
+- id: syscalls
+- id: si91x_mem_config_2
+- id: wiseconnect_common
+- id: wifi
+- id: sl_si91x_internal_stack
+- id: sl_power_manager
+- id: wifi_resources
+- id: network_manager
+- id: basic_network_config_manager
+- id: ble
+- id: ble_unified
+- id: log_none
+- id: si91x_log
+- id: si91x_log_iostream_formatted
+- id: iostream_si91x
+- id: iostream_retarget_stdio
+- id: iostream_uart_si91x
+  instance:
+  - vcom
+- id: gap
+- id: si91x_ble_adv_scan_default_config
+- id: smp
+- id: gatt_server
+- id: gatt_client
+requires:
+- name: device_needs_ram_execution
+  condition:
+  - si91x_common_flash
+toolchain_settings:
+- option: gcc_compiler_option
+  value: -Wall -Werror -Wno-error=deprecated-declarations
+- option: llvm_compiler_option
+  value: -Wall -Werror -Wno-error=deprecated-declarations
+configuration:
+- name: SL_BOARD_ENABLE_VCOM
+  value: '1'
+- name: SL_LOG_CONFIG_LEVEL_COMPILE_TIME
+  value: SL_LOG_CONFIG_LEVEL_INFO
+readme:
+- path: README.md
+ui_hints:
+  highlight:
+  - path: README.md
+    focus: true
+post_build:
+  profile: wiseconnect_soc
+sdk_extension:
+- id: wiseconnect3_sdk
+  vendor: silabs
+  version: 4.2.0
+sdk:
+  id: simplicity_sdk
+  vendor: silabs
+  version: 2026.12.0

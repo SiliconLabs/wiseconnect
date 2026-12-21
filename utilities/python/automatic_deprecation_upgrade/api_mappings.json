@@ -1,0 +1,206 @@
+{
+  "description": "API Replacement Configuration for WiSeConnect (derived from SL_DEPRECATED_API_WISECONNECT_4_0)",
+  "version": "2.0",
+  "replacements": [
+    {
+      "deprecated": "sl_wifi_get_wireless_info",
+      "replacement": "sl_wifi_get_interface_info",
+      "type": "function",
+      "case_sensitive": true,
+      "whole_word": true,
+      "file": "components/protocol/wifi/inc/sl_wifi.h"
+    },
+    {
+      "deprecated": "sl_si91x_set_join_configuration",
+      "replacement": "sl_wifi_set_join_configuration",
+      "type": "function",
+      "case_sensitive": true,
+      "whole_word": true,
+      "file": "components/protocol/wifi/inc/sl_wifi.h"
+    },
+    {
+      "deprecated": "sl_si91x_get_join_configuration",
+      "replacement": "sl_wifi_get_join_configuration",
+      "type": "function",
+      "case_sensitive": true,
+      "whole_word": true,
+      "file": "components/protocol/wifi/inc/sl_wifi.h"
+    },
+    {
+      "deprecated": "sl_si91x_get_saved_firmware_status",
+      "replacement": "sl_wifi_get_saved_firmware_status",
+      "type": "function",
+      "case_sensitive": true,
+      "whole_word": true,
+      "file": "components/protocol/wifi/inc/sl_wifi_callback_framework.h"
+    },
+    {
+      "deprecated": "sl_si91x_band_mode_t",
+      "replacement": "sl_wifi_band_mode_t",
+      "type": "enum",
+      "case_sensitive": true,
+      "whole_word": true,
+      "file": "components/protocol/wifi/inc/sl_wifi_constants.h"
+    },
+    {
+      "deprecated": "sl_si91x_region_code_t",
+      "replacement": "sl_wifi_region_code_t",
+      "type": "enum",
+      "case_sensitive": true,
+      "whole_word": true,
+      "file": "components/protocol/wifi/inc/sl_wifi_constants.h"
+    },
+    {
+      "deprecated": "sl_si91x_vap_id_t",
+      "replacement": "sl_wifi_vap_id_t",
+      "type": "enum",
+      "case_sensitive": true,
+      "whole_word": true,
+      "file": "components/protocol/wifi/inc/sl_wifi_constants.h"
+    },
+    {
+      "deprecated": "sl_si91x_boot_configuration_t",
+      "replacement": "sl_wifi_system_boot_configuration_t",
+      "type": "struct",
+      "case_sensitive": true,
+      "whole_word": true,
+      "file": "components/device/silabs/si91x/wireless/inc/sl_wifi_device.h"
+    },
+    {
+      "deprecated": "sl_si91x_timeout_t",
+      "replacement": "sl_wifi_timeout_t",
+      "type": "struct",
+      "case_sensitive": true,
+      "whole_word": true,
+      "file": "components/protocol/wifi/inc/sl_wifi_types.h"
+    },
+    {
+      "deprecated": "sl_si91x_module_state_stats_response_t",
+      "replacement": "sl_wifi_module_state_stats_response_t",
+      "type": "struct",
+      "case_sensitive": true,
+      "whole_word": true,
+      "file": "components/protocol/wifi/inc/sl_wifi_types.h"
+    },
+    {
+      "deprecated": "sl_si91x_fw_version_info_t",
+      "replacement": "sl_wifi_system_fw_version_info_t",
+      "type": "struct",
+      "case_sensitive": true,
+      "whole_word": true,
+      "file": "components/protocol/wifi/inc/sl_wifi_types.h"
+    },
+    {
+      "deprecated": "sl_si91x_fw_version_ext_info_t",
+      "replacement": "sl_wifi_fw_version_ext_info_t",
+      "type": "struct",
+      "case_sensitive": true,
+      "whole_word": true,
+      "file": "components/protocol/wifi/inc/sl_wifi_types.h"
+    },
+    {
+      "deprecated": "sl_si91x_firmware_header_t",
+      "replacement": "sl_wifi_firmware_header_t",
+      "type": "struct",
+      "case_sensitive": true,
+      "whole_word": true,
+      "file": "components/protocol/wifi/inc/sl_wifi_types.h"
+    },
+    {
+      "deprecated": "sl_si91x_packet_t",
+      "replacement": "sl_wifi_system_packet_t",
+      "type": "struct",
+      "case_sensitive": true,
+      "whole_word": true,
+      "file": "components/device/silabs/si91x/wireless/inc/sl_wifi_device.h"
+    },
+    {
+      "deprecated": "sl_si91x_dynamic_pool",
+      "replacement": "sl_wifi_system_dynamic_pool_t",
+      "type": "struct",
+      "case_sensitive": true,
+      "whole_word": true,
+      "file": "components/device/silabs/si91x/wireless/inc/sl_wifi_device.h"
+    },
+    {
+      "deprecated": "sl_si91x_performance_profile_t",
+      "replacement": "sl_wifi_system_performance_profile_t",
+      "type": "struct",
+      "case_sensitive": true,
+      "whole_word": true,
+      "file": "components/protocol/wifi/inc/sl_wifi_types.h"
+    },
+    {
+      "deprecated": "sl_si91x_operation_mode_t",
+      "replacement": "sl_wifi_operation_mode_t",
+      "type": "enum",
+      "case_sensitive": true,
+      "whole_word": true,
+      "file": "components/protocol/wifi/inc/sl_wifi_types.h"
+    },
+    {
+      "deprecated": "sl_si91x_coex_mode_t",
+      "replacement": "sl_wifi_system_coex_mode_t",
+      "type": "enum",
+      "case_sensitive": true,
+      "whole_word": true,
+      "file": "components/protocol/wifi/inc/sl_wifi_types.h"
+    },
+    {
+      "deprecated": "sl_si91x_twt_response_t",
+      "replacement": "sl_wifi_twt_response_t",
+      "type": "struct",
+      "case_sensitive": true,
+      "whole_word": true,
+      "file": "components/protocol/wifi/inc/sl_wifi_types.h"
+    },
+    {
+      "deprecated": "sl_si91x_request_tx_test_info_t",
+      "replacement": "sl_wifi_request_tx_test_info_t",
+      "type": "struct",
+      "case_sensitive": true,
+      "whole_word": true,
+      "file": "components/protocol/wifi/inc/sl_wifi_types.h"
+    },
+    {
+      "deprecated": "sl_si91x_async_stats_response_t",
+      "replacement": "sl_wifi_async_stats_response_t",
+      "type": "struct",
+      "case_sensitive": true,
+      "whole_word": true,
+      "file": "components/protocol/wifi/inc/sl_wifi_types.h"
+    },
+    {
+      "deprecated": "sl_si91x_advance_stats_response_t",
+      "replacement": "sl_wifi_advanced_stats_response_t",
+      "type": "struct",
+      "case_sensitive": true,
+      "whole_word": true,
+      "file": "components/protocol/wifi/inc/sl_wifi_types.h"
+    },
+    {
+      "deprecated": "sl_si91x_ap_keepalive_type_t",
+      "replacement": "sl_wifi_ap_keepalive_type_t",
+      "type": "enum",
+      "case_sensitive": true,
+      "whole_word": true,
+      "file": "components/protocol/wifi/inc/sl_wifi_constants.h"
+    },
+    {
+      "deprecated": "sl_si91x_ping_response_t",
+      "replacement": "sl_net_ping_response_t",
+      "type": "struct",
+      "case_sensitive": true,
+      "whole_word": true,
+      "file": "components/service/network_manager/inc/sl_net_types.h"
+    },
+    {
+      "deprecated": "sl_si91x_ap_reconfiguration_t",
+      "replacement": "sl_wifi_ap_reconfiguration_t",
+      "type": "struct",
+      "case_sensitive": true,
+      "whole_word": true,
+      "file": "components/protocol/wifi/inc/sl_wifi_types.h"
+    }
+  ]
+}
